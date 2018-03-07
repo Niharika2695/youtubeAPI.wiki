@@ -3,7 +3,7 @@ Welcome to the youtubeAPI wiki!
 To use Youtube API to search through videos 
 
 Problems Faced:
-The youtube API seems to be not working!?
+The youtube API seems to be not working!? Gives no errors in console either
 
 Screenshots:
 
